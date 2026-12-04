@@ -1,0 +1,190 @@
+{
+  "scriptCompleted": true,
+  "contentDigest": "bfa77ad4f91cb74986e56efc3a88ce4669514ad1fca2b129fefb479168b3b72e",
+  "files": [
+    {
+      "path": ".github/workflows/release.yml",
+      "language": "yaml",
+      "sizeLines": 72,
+      "fileCategory": "infra"
+    },
+    {
+      "path": ".graphify/graph.db",
+      "language": "db",
+      "sizeLines": 615,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".graphify/memory.db",
+      "language": "db",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".nvmrc",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 361,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "package.json",
+      "language": "json",
+      "sizeLines": 52,
+      "fileCategory": "config"
+    },
+    {
+      "path": "skills/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 129,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "src/agents.test.ts",
+      "language": "typescript",
+      "sizeLines": 134,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/agents.ts",
+      "language": "typescript",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/commands/config.ts",
+      "language": "typescript",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/commands/get.ts",
+      "language": "typescript",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/commands/index.ts",
+      "language": "typescript",
+      "sizeLines": 4,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/commands/search.ts",
+      "language": "typescript",
+      "sizeLines": 152,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/commands/setup.ts",
+      "language": "typescript",
+      "sizeLines": 220,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/constants.ts",
+      "language": "typescript",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/icon-utils.test.ts",
+      "language": "typescript",
+      "sizeLines": 166,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/icon-utils.ts",
+      "language": "typescript",
+      "sizeLines": 128,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/index.ts",
+      "language": "typescript",
+      "sizeLines": 54,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/memory.ts",
+      "language": "typescript",
+      "sizeLines": 137,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/project-sync.ts",
+      "language": "typescript",
+      "sizeLines": 261,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/server.ts",
+      "language": "typescript",
+      "sizeLines": 627,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/types.ts",
+      "language": "typescript",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/utils.ts",
+      "language": "typescript",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "tsconfig.json",
+      "language": "json",
+      "sizeLines": 29,
+      "fileCategory": "config"
+    }
+  ],
+  "totalFiles": 24,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "small",
+  "failures": [],
+  "stats": {
+    "filesScanned": 24,
+    "byCategory": {
+      "infra": 1,
+      "code": 19,
+      "docs": 2,
+      "config": 2
+    },
+    "byLanguage": {
+      "yaml": 1,
+      "db": 2,
+      "unknown": 1,
+      "markdown": 2,
+      "json": 2,
+      "typescript": 16
+    }
+  },
+  "projectName": "better-icons",
+  "projectDescription": "MCP server and CLI for searching and retrieving icons from 200+ Iconify icon libraries, with learned preferences and project icon syncing.",
+  "name": "better-icons",
+  "description": "MCP server and CLI for searching and retrieving icons from 200+ Iconify icon libraries, with learned preferences and project icon syncing.",
+  "languages": [
+    "typescript",
+    "yaml",
+    "json",
+    "markdown"
+  ],
+  "frameworks": [
+    "Model Context Protocol SDK",
+    "Commander.js",
+    "Bun",
+    "@clack/prompts",
+    "Zod"
+  ],
+  "readmeHead": "# Better Icons\n\nSearch and retrieve 200,000+ icons from 150+ icon collections. Works as an MCP server for AI agents or CLI tool.\n\n## Quick Start\n\n### Add Skills\n\nEnable the `better-icons` CLI features in your agent environment (matches all examples below):\n\n```bash\nnpx skills add better-auth/better-icons\n```\n\n### Direct CLI Installation\n\nAlternatively, install the CLI globally for direct non-agent use:\n\n```bash\n# Using npm\nnpm install -g better-icons\n\n# Using Bun (faster)\nbun add -g better-icons\n```\n\n---\n\n### MCP Server (AI Agents)\n\nConfigure the MCP server to enable icon tools in your AI coding agents.\n\n```bash\nnpx better-icons setup\n```\n\nThis interactively configures the MCP server for:\n- **Cursor**\n- **Claude Code**\n- **OpenCode**\n- **Windsurf**\n- **VS Code (Copilot)**\n- **Google Antigravity**\n\nOr [configure manually](#manual-installation).\n\n### CLI (Direct Usage)\n\nUse the CLI to search and retrieve icons directly from your terminal.\n\n```bash\n# 1. Search for icons (finds icons across 150+ collections)\nnpx better-icons search arrow --limit 10\nnpx better-icons search home --prefix lucide\n\n# 2. Get icon SVG (outputs raw code or saves to file)\nnpx better-icons get lucide:home > icon.svg\nnpx better-icons get mdi:account --color '#333' --size 24\n\n# 3. JSON output for scripting\nnpx better-icons search settings --json | jq '.icons[:5]'\nnpx better-icons get heroicons:check --json\n```\n\n\n\n## Why?\n\nIcons are a common pain point in AI-assisted coding. Models often struggle to know which icons are available, generate correct SVG code, maintain consistent styles, and organize icons properly. Inline SVGs also consume unnecessary tokens.\n\n## Features\n\n- **200,000+ Icons** - Search across 150+ icon collections (Lucide, Heroicons, Material Design, etc.)\n- **Auto-Learning** - Remembers which icon collections you use and prioritizes them in future searches\n- **Project Sync** - Icons are written directly to your icons file (`.tsx`, `.ts`, `.js`) instead of pasting SVG into chat (saves tokens!)\n- **Batch Retrieval** - Get multiple icons at once\n- **Similar Icons** - Find the same icon across different collections and styles\n- **Recent Icons** - Quick access to icons you've used before\n- **Multi-Framework** - React, Vue, Svelte, Solid, and raw SVG exports\n\n## Manual Installation\n\n### Cursor\n\nAdd to `~/.cursor/mcp.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"better-icons\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"better-icons\"]\n    }\n  }\n}\n```\n\n### Claude Code (CLI)\n\nAdd to `~/.claude/settings.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"better-icons\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"better-icons\"]\n    }\n  }\n}\n```\n\n### Google Antigravity\n\nAdd to `~/.gemini/antigravity/mcp_config.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"better-icons\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"better-icons\"]\n    }\n  }\n}\n```\n\n## MCP Tools\n\nThe following tools are available when using the MCP server with AI agents.\n\n### `search_icons`\n\nSearch for icons across 150+ ico",
+  "projectRoot": "/Users/timothy/Desktop/opspace/external/better-icons"
+}

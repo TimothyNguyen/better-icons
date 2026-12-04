@@ -1,0 +1,71 @@
+{
+  "scriptCompleted": true,
+  "stats": {
+    "filesScanned": 24,
+    "filesWithImports": 12,
+    "totalEdges": 24
+  },
+  "failures": [],
+  "importMap": {
+    ".github/workflows/release.yml": [],
+    ".graphify/graph.db": [],
+    ".graphify/memory.db": [],
+    ".nvmrc": [],
+    "README.md": [],
+    "package.json": [],
+    "skills/SKILL.md": [],
+    "src/agents.test.ts": [
+      "src/agents.ts"
+    ],
+    "src/agents.ts": [
+      "src/constants.ts",
+      "src/types.ts"
+    ],
+    "src/commands/config.ts": [
+      "src/agents.ts"
+    ],
+    "src/commands/get.ts": [
+      "src/constants.ts",
+      "src/icon-utils.ts"
+    ],
+    "src/commands/index.ts": [],
+    "src/commands/search.ts": [
+      "src/constants.ts",
+      "src/icon-utils.ts",
+      "src/types.ts"
+    ],
+    "src/commands/setup.ts": [
+      "src/agents.ts",
+      "src/types.ts",
+      "src/utils.ts"
+    ],
+    "src/constants.ts": [
+      "package.json"
+    ],
+    "src/icon-utils.test.ts": [
+      "src/icon-utils.ts"
+    ],
+    "src/icon-utils.ts": [],
+    "src/index.ts": [
+      "src/commands/index.ts",
+      "src/constants.ts",
+      "src/server.ts"
+    ],
+    "src/memory.ts": [],
+    "src/project-sync.ts": [
+      "src/memory.ts"
+    ],
+    "src/server.ts": [
+      "src/constants.ts",
+      "src/icon-utils.ts",
+      "src/memory.ts",
+      "src/project-sync.ts",
+      "src/types.ts"
+    ],
+    "src/types.ts": [],
+    "src/utils.ts": [
+      "src/types.ts"
+    ],
+    "tsconfig.json": []
+  }
+}

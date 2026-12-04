@@ -1,0 +1,90 @@
+[
+  {
+    "order": 1,
+    "title": "Project Overview",
+    "description": "Start with the README and package manifest to see what better-icons ships: an MCP server plus a CLI for searching and fetching Iconify icons.",
+    "nodeIds": [
+      "document:README.md",
+      "config:package.json"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "CLI Entry Point",
+    "description": "The Commander program wires five commands and falls back to starting the MCP server when an agent invokes the binary without arguments.",
+    "nodeIds": [
+      "file:src/index.ts",
+      "file:src/commands/index.ts"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "MCP Server and Its Tools",
+    "description": "The MCP server registers eleven tools over stdio, from search and batch fetch to preference management and project sync. Read the tool handlers to see how each talks to Iconify.",
+    "nodeIds": [
+      "file:src/server.ts",
+      "file:src/types.ts"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "Icon Rendering",
+    "description": "Alias resolution and SVG assembly live in the icon utilities: viewBox math, size handling, and fill injection for every shape element.",
+    "nodeIds": [
+      "file:src/icon-utils.ts"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Learned Preferences",
+    "description": "Usage counts and recent history are persisted under the home directory with atomic writes, then used to rank future search results.",
+    "nodeIds": [
+      "file:src/memory.ts"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "Project Icon Sync",
+    "description": "The sync path turns an icon into React, Vue, Svelte, Solid or plain SVG code and appends it to the user's icons file without duplicating entries.",
+    "nodeIds": [
+      "file:src/project-sync.ts"
+    ]
+  },
+  {
+    "order": 7,
+    "title": "Setup Wizard",
+    "description": "The setup command detects coding agents, picks global or project scope, and merges the server entry into each agent config file.",
+    "nodeIds": [
+      "file:src/commands/setup.ts",
+      "file:src/agents.ts",
+      "file:src/utils.ts"
+    ]
+  },
+  {
+    "order": 8,
+    "title": "Search and Get Commands",
+    "description": "The two query commands print terminal links, download SVG files, or emit raw SVG for piping.",
+    "nodeIds": [
+      "file:src/commands/search.ts",
+      "file:src/commands/get.ts",
+      "file:src/constants.ts"
+    ]
+  },
+  {
+    "order": 9,
+    "title": "Release Pipeline",
+    "description": "A tag push triggers release notes, a Bun build, dist-tag calculation, and an npm publish with provenance.",
+    "nodeIds": [
+      "pipeline:.github/workflows/release.yml",
+      "config:tsconfig.json"
+    ]
+  },
+  {
+    "order": 10,
+    "title": "Agent Skill Guide",
+    "description": "The packaged skill document tells an agent when to search, fetch, or sync icons, closing the loop between documentation and the MCP tools.",
+    "nodeIds": [
+      "document:skills/SKILL.md"
+    ]
+  }
+]

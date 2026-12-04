@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 24,
+  "totalBatches": 3,
+  "exportsByPath": {
+    ".graphify/graph.db": [],
+    ".graphify/memory.db": [],
+    ".nvmrc": [],
+    "src/agents.test.ts": [],
+    "src/agents.ts": [
+      "getAgentConfigs",
+      "getMcpServerConfig",
+      "getOpenCodeMcpConfig"
+    ],
+    "src/commands/config.ts": [
+      "configCommand"
+    ],
+    "src/commands/get.ts": [
+      "getCommand"
+    ],
+    "src/commands/index.ts": [
+      "setupCommand",
+      "configCommand",
+      "searchCommand",
+      "getCommand"
+    ],
+    "src/commands/search.ts": [
+      "searchCommand"
+    ],
+    "src/commands/setup.ts": [
+      "setupCommand"
+    ],
+    "src/constants.ts": [
+      "PACKAGE_NAME",
+      "VERSION",
+      "ICONIFY_API"
+    ],
+    "src/icon-utils.test.ts": [],
+    "src/icon-utils.ts": [
+      "resolveIconAlias",
+      "buildSvg",
+      "sortByPreferredCollections",
+      "sortByLearnedPreferences"
+    ],
+    "src/index.ts": [],
+    "src/memory.ts": [
+      "getPreferencesPath",
+      "loadPreferences",
+      "savePreferences",
+      "trackUsage",
+      "getPreferredCollections",
+      "getRecentIcons",
+      "clearPreferences"
+    ],
+    "src/project-sync.ts": [
+      "iconIdToComponentName",
+      "generateIconComponent",
+      "parseExistingIcons",
+      "getFileHeader",
+      "addIconToFile",
+      "getImportStatement"
+    ],
+    "src/server.ts": [
+      "runServer"
+    ],
+    "src/types.ts": [],
+    "src/utils.ts": [
+      "shortenPath",
+      "readJsonFile",
+      "writeJsonFile"
+    ]
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": ".github/workflows/release.yml",
+          "language": "yaml",
+          "sizeLines": 72,
+          "fileCategory": "infra"
+        }
+      ],
+      "batchImportData": {
+        ".github/workflows/release.yml": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 361,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "package.json",
+          "language": "json",
+          "sizeLines": 52,
+          "fileCategory": "config"
+        },
+        {
+          "path": "tsconfig.json",
+          "language": "json",
+          "sizeLines": 29,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "README.md": [],
+        "package.json": [],
+        "tsconfig.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": ".graphify/graph.db",
+          "language": "db",
+          "sizeLines": 615,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".graphify/memory.db",
+          "language": "db",
+          "sizeLines": 12,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".nvmrc",
+          "language": "unknown",
+          "sizeLines": 1,
+          "fileCategory": "code"
+        },
+        {
+          "path": "skills/SKILL.md",
+          "language": "markdown",
+          "sizeLines": 129,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "src/agents.test.ts",
+          "language": "typescript",
+          "sizeLines": 134,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/agents.ts",
+          "language": "typescript",
+          "sizeLines": 97,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/commands/config.ts",
+          "language": "typescript",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/commands/get.ts",
+          "language": "typescript",
+          "sizeLines": 50,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/commands/index.ts",
+          "language": "typescript",
+          "sizeLines": 4,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/commands/search.ts",
+          "language": "typescript",
+          "sizeLines": 152,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/commands/setup.ts",
+          "language": "typescript",
+          "sizeLines": 220,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/constants.ts",
+          "language": "typescript",
+          "sizeLines": 5,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/icon-utils.test.ts",
+          "language": "typescript",
+          "sizeLines": 166,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/icon-utils.ts",
+          "language": "typescript",
+          "sizeLines": 128,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/index.ts",
+          "language": "typescript",
+          "sizeLines": 54,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/memory.ts",
+          "language": "typescript",
+          "sizeLines": 137,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/project-sync.ts",
+          "language": "typescript",
+          "sizeLines": 261,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/server.ts",
+          "language": "typescript",
+          "sizeLines": 627,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/types.ts",
+          "language": "typescript",
+          "sizeLines": 51,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/utils.ts",
+          "language": "typescript",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".graphify/graph.db": [],
+        ".graphify/memory.db": [],
+        ".nvmrc": [],
+        "skills/SKILL.md": [],
+        "src/agents.test.ts": [],
+        "src/agents.ts": [],
+        "src/commands/config.ts": [],
+        "src/commands/get.ts": [],
+        "src/commands/index.ts": [],
+        "src/commands/search.ts": [],
+        "src/commands/setup.ts": [],
+        "src/constants.ts": [],
+        "src/icon-utils.test.ts": [],
+        "src/icon-utils.ts": [],
+        "src/index.ts": [],
+        "src/memory.ts": [],
+        "src/project-sync.ts": [],
+        "src/server.ts": [],
+        "src/types.ts": [],
+        "src/utils.ts": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

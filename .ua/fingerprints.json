@@ -1,0 +1,1037 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "033316ecb8f4982235af4111a2257e80231f5ab1",
+  "generatedAt": "2026-11-28T17:23:22.149Z",
+  "files": {
+    ".github/workflows/release.yml": {
+      "filePath": ".github/workflows/release.yml",
+      "contentHash": "4247258ffc84bba77d8bb7ed7641e95589cf995878be5c11da0a2f1050336a02",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 73,
+      "hasStructuralAnalysis": false
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "dcd17a52ded5773b4d9fac34add9e72be8204a936b6ee5642d030645208d7621",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 362,
+      "hasStructuralAnalysis": false
+    },
+    "package.json": {
+      "filePath": "package.json",
+      "contentHash": "61fe2e014ba8c8a9d8d911ba6dde674470a0cc45ffac101a214cfaacbce16703",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 53,
+      "hasStructuralAnalysis": false
+    },
+    "skills/SKILL.md": {
+      "filePath": "skills/SKILL.md",
+      "contentHash": "3d12532000bae46a54ac5ea47a8cc5ce24cb7008b366abe6ccf4f7e86c489110",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 130,
+      "hasStructuralAnalysis": false
+    },
+    "src/agents.test.ts": {
+      "filePath": "src/agents.test.ts",
+      "contentHash": "434bb127dfcb5865e425f4240a5d4b38e0ca73f44900aa1e15dbbf8a13f69f66",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "bun:test",
+          "specifiers": [
+            "test",
+            "expect",
+            "describe"
+          ]
+        },
+        {
+          "source": "node:os",
+          "specifiers": [
+            "homedir"
+          ]
+        },
+        {
+          "source": "node:path",
+          "specifiers": [
+            "join"
+          ]
+        },
+        {
+          "source": "./agents.js",
+          "specifiers": [
+            "getAgentConfigs",
+            "getMcpServerConfig",
+            "getOpenCodeMcpConfig"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 135,
+      "hasStructuralAnalysis": true
+    },
+    "src/agents.ts": {
+      "filePath": "src/agents.ts",
+      "contentHash": "122a657ab9fab1e20a6770758d564ba22fdec0b4f264e0446b19f130c05204cd",
+      "functions": [
+        {
+          "name": "getClaudeCodeConfigPath",
+          "params": [
+            "home"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 11
+        },
+        {
+          "name": "isClaudeCodeDetected",
+          "params": [
+            "home"
+          ],
+          "returnType": "boolean",
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "getAgentConfigs",
+          "params": [],
+          "returnType": "AgentConfig[]",
+          "exported": true,
+          "lineCount": 49
+        },
+        {
+          "name": "getMcpServerConfig",
+          "params": [],
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "getOpenCodeMcpConfig",
+          "params": [],
+          "exported": true,
+          "lineCount": 9
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "node:fs",
+          "specifiers": [
+            "existsSync"
+          ]
+        },
+        {
+          "source": "node:os",
+          "specifiers": [
+            "homedir"
+          ]
+        },
+        {
+          "source": "node:path",
+          "specifiers": [
+            "join"
+          ]
+        },
+        {
+          "source": "./types.js",
+          "specifiers": [
+            "AgentConfig"
+          ]
+        },
+        {
+          "source": "./constants.js",
+          "specifiers": [
+            "PACKAGE_NAME"
+          ]
+        }
+      ],
+      "exports": [
+        "getAgentConfigs",
+        "getMcpServerConfig",
+        "getOpenCodeMcpConfig"
+      ],
+      "totalLines": 98,
+      "hasStructuralAnalysis": true
+    },
+    "src/commands/config.ts": {
+      "filePath": "src/commands/config.ts",
+      "contentHash": "ab12abed070d8488fd590ee0bca7060ddfe9ba77732a0d59cf58a0b172be791f",
+      "functions": [
+        {
+          "name": "configCommand",
+          "params": [],
+          "exported": true,
+          "lineCount": 26
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@clack/prompts",
+          "specifiers": [
+            "* as p"
+          ]
+        },
+        {
+          "source": "chalk",
+          "specifiers": [
+            "chalk"
+          ]
+        },
+        {
+          "source": "../agents.js",
+          "specifiers": [
+            "getMcpServerConfig",
+            "getOpenCodeMcpConfig"
+          ]
+        }
+      ],
+      "exports": [
+        "configCommand"
+      ],
+      "totalLines": 31,
+      "hasStructuralAnalysis": true
+    },
+    "src/commands/get.ts": {
+      "filePath": "src/commands/get.ts",
+      "contentHash": "641d36597f5b405640c1a1d2efd275c2a2b05a49572cace0c9b0076d6792cf92",
+      "functions": [
+        {
+          "name": "getCommand",
+          "params": [
+            "iconId",
+            "options"
+          ],
+          "returnType": "Promise<void>",
+          "exported": true,
+          "lineCount": 40
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "chalk",
+          "specifiers": [
+            "chalk"
+          ]
+        },
+        {
+          "source": "../constants.js",
+          "specifiers": [
+            "ICONIFY_API"
+          ]
+        },
+        {
+          "source": "../icon-utils.js",
+          "specifiers": [
+            "resolveIconAlias",
+            "buildSvg",
+            "IconSet"
+          ]
+        }
+      ],
+      "exports": [
+        "getCommand"
+      ],
+      "totalLines": 51,
+      "hasStructuralAnalysis": true
+    },
+    "src/commands/index.ts": {
+      "filePath": "src/commands/index.ts",
+      "contentHash": "416a539a0ab64f8d45d6ed78fb34b489ac19fe1beebc57f467807c9a14cfeaa6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "setupCommand",
+        "configCommand",
+        "searchCommand",
+        "getCommand"
+      ],
+      "totalLines": 5,
+      "hasStructuralAnalysis": true
+    },
+    "src/commands/search.ts": {
+      "filePath": "src/commands/search.ts",
+      "contentHash": "60fff96c2801de8ab6fa8fdd47c63d1b12821a5b6f69db199a290736151fa78a",
+      "functions": [
+        {
+          "name": "searchCommand",
+          "params": [
+            "query",
+            "options"
+          ],
+          "returnType": "Promise<void>",
+          "exported": true,
+          "lineCount": 54
+        },
+        {
+          "name": "downloadIcons",
+          "params": [
+            "icons",
+            "options"
+          ],
+          "returnType": "Promise<void>",
+          "exported": false,
+          "lineCount": 81
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "node:fs",
+          "specifiers": [
+            "existsSync",
+            "mkdirSync",
+            "writeFileSync"
+          ]
+        },
+        {
+          "source": "node:path",
+          "specifiers": [
+            "join",
+            "resolve"
+          ]
+        },
+        {
+          "source": "chalk",
+          "specifiers": [
+            "chalk"
+          ]
+        },
+        {
+          "source": "../constants.js",
+          "specifiers": [
+            "ICONIFY_API"
+          ]
+        },
+        {
+          "source": "../icon-utils.js",
+          "specifiers": [
+            "resolveIconAlias",
+            "buildSvg",
+            "IconSet"
+          ]
+        },
+        {
+          "source": "../types.js",
+          "specifiers": [
+            "IconifySearchResult"
+          ]
+        }
+      ],
+      "exports": [
+        "searchCommand"
+      ],
+      "totalLines": 153,
+      "hasStructuralAnalysis": true
+    },
+    "src/commands/setup.ts": {
+      "filePath": "src/commands/setup.ts",
+      "contentHash": "9cd71a700f9c5265802209b43aec136dab0f89e64ee1d9ded5741fa22a7f6775",
+      "functions": [
+        {
+          "name": "setupCommand",
+          "params": [
+            "options"
+          ],
+          "exported": true,
+          "lineCount": 189
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "node:fs",
+          "specifiers": [
+            "existsSync"
+          ]
+        },
+        {
+          "source": "@clack/prompts",
+          "specifiers": [
+            "* as p"
+          ]
+        },
+        {
+          "source": "chalk",
+          "specifiers": [
+            "chalk"
+          ]
+        },
+        {
+          "source": "../agents.js",
+          "specifiers": [
+            "getAgentConfigs",
+            "getMcpServerConfig",
+            "getOpenCodeMcpConfig"
+          ]
+        },
+        {
+          "source": "../utils.js",
+          "specifiers": [
+            "shortenPath",
+            "readJsonFile",
+            "writeJsonFile"
+          ]
+        },
+        {
+          "source": "../types.js",
+          "specifiers": [
+            "AgentConfig",
+            "InstallResult",
+            "ConfigScope"
+          ]
+        }
+      ],
+      "exports": [
+        "setupCommand"
+      ],
+      "totalLines": 221,
+      "hasStructuralAnalysis": true
+    },
+    "src/constants.ts": {
+      "filePath": "src/constants.ts",
+      "contentHash": "30fb612dda926064cfb0351081878b5c48e0e2e05f2fa1a6fd72875125cd5eb5",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "../package.json",
+          "specifiers": [
+            "packageJson"
+          ]
+        }
+      ],
+      "exports": [
+        "PACKAGE_NAME",
+        "VERSION",
+        "ICONIFY_API"
+      ],
+      "totalLines": 6,
+      "hasStructuralAnalysis": true
+    },
+    "src/icon-utils.test.ts": {
+      "filePath": "src/icon-utils.test.ts",
+      "contentHash": "bcb94d256e21fea8f415c67b3d425d486690956f511e65cc07673e04868560c8",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "bun:test",
+          "specifiers": [
+            "test",
+            "expect",
+            "describe"
+          ]
+        },
+        {
+          "source": "./icon-utils.js",
+          "specifiers": [
+            "resolveIconAlias",
+            "buildSvg",
+            "sortByPreferredCollections"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 167,
+      "hasStructuralAnalysis": true
+    },
+    "src/icon-utils.ts": {
+      "filePath": "src/icon-utils.ts",
+      "contentHash": "05e0f2ffa264bd3e29e15ba96d28718542659e781fde7c8690a8e6a8acffe0c3",
+      "functions": [
+        {
+          "name": "resolveIconAlias",
+          "params": [
+            "iconSet",
+            "name",
+            "maxDepth"
+          ],
+          "returnType": "string",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "applyFillToBody",
+          "params": [
+            "body",
+            "color"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 12
+        },
+        {
+          "name": "buildSvg",
+          "params": [
+            "iconData",
+            "defaults",
+            "options"
+          ],
+          "returnType": "string",
+          "exported": true,
+          "lineCount": 17
+        },
+        {
+          "name": "getIconPrefix",
+          "params": [
+            "iconId"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "sortByPreferredCollections",
+          "params": [
+            "icons",
+            "style",
+            "learnedPreferences"
+          ],
+          "returnType": "string[]",
+          "exported": true,
+          "lineCount": 29
+        },
+        {
+          "name": "sortByLearnedPreferences",
+          "params": [
+            "icons",
+            "learnedPreferences"
+          ],
+          "returnType": "string[]",
+          "exported": true,
+          "lineCount": 21
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "resolveIconAlias",
+        "buildSvg",
+        "sortByPreferredCollections",
+        "sortByLearnedPreferences"
+      ],
+      "totalLines": 129,
+      "hasStructuralAnalysis": true
+    },
+    "src/index.ts": {
+      "filePath": "src/index.ts",
+      "contentHash": "03c89156ba8165f1209238dd32bc31075a2f53b55dab3549052dbf7127a26e5b",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "commander",
+          "specifiers": [
+            "program"
+          ]
+        },
+        {
+          "source": "./constants.js",
+          "specifiers": [
+            "VERSION"
+          ]
+        },
+        {
+          "source": "./commands/index.js",
+          "specifiers": [
+            "setupCommand",
+            "configCommand",
+            "searchCommand",
+            "getCommand"
+          ]
+        },
+        {
+          "source": "./server.js",
+          "specifiers": [
+            "runServer"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 55,
+      "hasStructuralAnalysis": true
+    },
+    "src/memory.ts": {
+      "filePath": "src/memory.ts",
+      "contentHash": "2e445b62410e413ddc6c1a09142939c5305696e6f3f70fbf8abc63641c99a72b",
+      "functions": [
+        {
+          "name": "getPreferencesPath",
+          "params": [],
+          "returnType": "string",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "loadPreferences",
+          "params": [],
+          "returnType": "Preferences",
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "savePreferences",
+          "params": [
+            "prefs"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 25
+        },
+        {
+          "name": "trackUsage",
+          "params": [
+            "collectionPrefix",
+            "iconId"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 35
+        },
+        {
+          "name": "getPreferredCollections",
+          "params": [],
+          "returnType": "string[]",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "getRecentIcons",
+          "params": [
+            "limit"
+          ],
+          "returnType": "IconHistoryEntry[]",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "clearPreferences",
+          "params": [],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "node:fs",
+          "specifiers": [
+            "existsSync",
+            "mkdirSync",
+            "readFileSync",
+            "writeFileSync",
+            "renameSync"
+          ]
+        },
+        {
+          "source": "node:os",
+          "specifiers": [
+            "homedir"
+          ]
+        },
+        {
+          "source": "node:path",
+          "specifiers": [
+            "dirname",
+            "join"
+          ]
+        }
+      ],
+      "exports": [
+        "getPreferencesPath",
+        "loadPreferences",
+        "savePreferences",
+        "trackUsage",
+        "getPreferredCollections",
+        "getRecentIcons",
+        "clearPreferences"
+      ],
+      "totalLines": 138,
+      "hasStructuralAnalysis": true
+    },
+    "src/project-sync.ts": {
+      "filePath": "src/project-sync.ts",
+      "contentHash": "1e07907b464c8c3f4a4c8873b29446b9357b86ba0043f1f596e58a008e1f8dc0",
+      "functions": [
+        {
+          "name": "iconIdToComponentName",
+          "params": [
+            "iconId"
+          ],
+          "returnType": "string",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "generateIconComponent",
+          "params": [
+            "componentName",
+            "svg",
+            "iconId",
+            "framework"
+          ],
+          "returnType": "string",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "generateReactComponent",
+          "params": [
+            "name",
+            "svg",
+            "iconId"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 15
+        },
+        {
+          "name": "generateVueComponent",
+          "params": [
+            "name",
+            "svg",
+            "iconId"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 10
+        },
+        {
+          "name": "generateSvelteComponent",
+          "params": [
+            "name",
+            "svg",
+            "iconId"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 9
+        },
+        {
+          "name": "generateSolidComponent",
+          "params": [
+            "name",
+            "svg",
+            "iconId"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "generateSvgExport",
+          "params": [
+            "name",
+            "svg",
+            "iconId"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "parseExistingIcons",
+          "params": [
+            "filePath"
+          ],
+          "returnType": "Map<string, string>",
+          "exported": true,
+          "lineCount": 43
+        },
+        {
+          "name": "getFileHeader",
+          "params": [
+            "framework"
+          ],
+          "returnType": "string",
+          "exported": true,
+          "lineCount": 35
+        },
+        {
+          "name": "addIconToFile",
+          "params": [
+            "filePath",
+            "iconId",
+            "svg",
+            "framework",
+            "customName"
+          ],
+          "returnType": "{ componentName: string; alreadyExists: boolean }",
+          "exported": true,
+          "lineCount": 41
+        },
+        {
+          "name": "getImportStatement",
+          "params": [
+            "filePath",
+            "componentName",
+            "framework"
+          ],
+          "returnType": "string",
+          "exported": true,
+          "lineCount": 18
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "node:fs",
+          "specifiers": [
+            "existsSync",
+            "readFileSync",
+            "writeFileSync",
+            "mkdirSync"
+          ]
+        },
+        {
+          "source": "node:path",
+          "specifiers": [
+            "dirname",
+            "basename"
+          ]
+        },
+        {
+          "source": "./memory.js",
+          "specifiers": [
+            "IconFramework"
+          ]
+        }
+      ],
+      "exports": [
+        "iconIdToComponentName",
+        "generateIconComponent",
+        "parseExistingIcons",
+        "getFileHeader",
+        "addIconToFile",
+        "getImportStatement"
+      ],
+      "totalLines": 262,
+      "hasStructuralAnalysis": true
+    },
+    "src/server.ts": {
+      "filePath": "src/server.ts",
+      "contentHash": "8f0e7a522e74bd7a12264c2a9bbfccdbfd938b50fe0bc2e9ed7b6592fe3c8d93",
+      "functions": [
+        {
+          "name": "parseSearchResult",
+          "params": [
+            "data"
+          ],
+          "returnType": "IconifySearchResult | null",
+          "exported": false,
+          "lineCount": 13
+        },
+        {
+          "name": "parseIconSet",
+          "params": [
+            "data"
+          ],
+          "returnType": "IconSet | null",
+          "exported": false,
+          "lineCount": 10
+        },
+        {
+          "name": "parseCollections",
+          "params": [
+            "data"
+          ],
+          "returnType": "Record<string, IconifyCollection> | null",
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "getTimeAgo",
+          "params": [
+            "date"
+          ],
+          "returnType": "string",
+          "exported": false,
+          "lineCount": 11
+        },
+        {
+          "name": "runServer",
+          "params": [],
+          "returnType": "Promise<void>",
+          "exported": true,
+          "lineCount": 555
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "@modelcontextprotocol/sdk/server/mcp.js",
+          "specifiers": [
+            "McpServer"
+          ]
+        },
+        {
+          "source": "@modelcontextprotocol/sdk/server/stdio.js",
+          "specifiers": [
+            "StdioServerTransport"
+          ]
+        },
+        {
+          "source": "zod",
+          "specifiers": [
+            "z"
+          ]
+        },
+        {
+          "source": "./constants.js",
+          "specifiers": [
+            "VERSION",
+            "ICONIFY_API"
+          ]
+        },
+        {
+          "source": "./icon-utils.js",
+          "specifiers": [
+            "resolveIconAlias",
+            "buildSvg",
+            "sortByPreferredCollections",
+            "sortByLearnedPreferences",
+            "IconSet"
+          ]
+        },
+        {
+          "source": "./memory.js",
+          "specifiers": [
+            "trackUsage",
+            "getPreferredCollections",
+            "loadPreferences",
+            "clearPreferences",
+            "getRecentIcons",
+            "IconFramework"
+          ]
+        },
+        {
+          "source": "./project-sync.js",
+          "specifiers": [
+            "addIconToFile",
+            "parseExistingIcons",
+            "getImportStatement"
+          ]
+        },
+        {
+          "source": "./types.js",
+          "specifiers": [
+            "IconifySearchResult",
+            "IconifyCollection"
+          ]
+        }
+      ],
+      "exports": [
+        "runServer"
+      ],
+      "totalLines": 628,
+      "hasStructuralAnalysis": true
+    },
+    "src/types.ts": {
+      "filePath": "src/types.ts",
+      "contentHash": "53f31824e91bd60a14f9c0c3ee7bb0687245c35a277a4356856783de2988a85c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 52,
+      "hasStructuralAnalysis": true
+    },
+    "src/utils.ts": {
+      "filePath": "src/utils.ts",
+      "contentHash": "5e37b2491fecdeae6c9dd9051625c6540251f64aaabe3efc34f4bae615ae2e4e",
+      "functions": [
+        {
+          "name": "shortenPath",
+          "params": [
+            "fullPath"
+          ],
+          "returnType": "string",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "readJsonFile",
+          "params": [
+            "path"
+          ],
+          "returnType": "McpConfig",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "writeJsonFile",
+          "params": [
+            "path",
+            "data"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "node:fs",
+          "specifiers": [
+            "existsSync",
+            "mkdirSync",
+            "readFileSync",
+            "writeFileSync"
+          ]
+        },
+        {
+          "source": "node:os",
+          "specifiers": [
+            "homedir"
+          ]
+        },
+        {
+          "source": "node:path",
+          "specifiers": [
+            "dirname"
+          ]
+        },
+        {
+          "source": "./types.js",
+          "specifiers": [
+            "McpConfig"
+          ]
+        }
+      ],
+      "exports": [
+        "shortenPath",
+        "readJsonFile",
+        "writeJsonFile"
+      ],
+      "totalLines": 36,
+      "hasStructuralAnalysis": true
+    },
+    "tsconfig.json": {
+      "filePath": "tsconfig.json",
+      "contentHash": "11a68339a9c6a0c04a67b95dff9eefd9a92c42fa35161411048405272ab192c8",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 30,
+      "hasStructuralAnalysis": false
+    }
+  }
+}

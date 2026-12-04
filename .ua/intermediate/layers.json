@@ -1,0 +1,69 @@
+[
+  {
+    "id": "layer:cli-and-commands",
+    "name": "CLI and Commands",
+    "description": "Commander entry point, command handlers, and the interactive setup wizard that configure agents and run one-off icon queries.",
+    "nodeIds": [
+      "file:src/index.ts",
+      "file:src/commands/index.ts",
+      "file:src/commands/setup.ts",
+      "file:src/commands/config.ts",
+      "file:src/commands/search.ts",
+      "file:src/commands/get.ts"
+    ]
+  },
+  {
+    "id": "layer:mcp-server",
+    "name": "MCP Server and Tools",
+    "description": "Stdio Model Context Protocol server, its eleven registered icon tools, and the agent/config helpers the setup flow relies on.",
+    "nodeIds": [
+      "file:src/server.ts",
+      "file:src/agents.ts",
+      "file:src/utils.ts",
+      "file:src/agents.test.ts",
+      "endpoint:src/server.ts:search_icons",
+      "endpoint:src/server.ts:get_icon",
+      "endpoint:src/server.ts:list_collections",
+      "endpoint:src/server.ts:recommend_icons",
+      "endpoint:src/server.ts:get_icon_preferences",
+      "endpoint:src/server.ts:clear_icon_preferences",
+      "endpoint:src/server.ts:find_similar_icons",
+      "endpoint:src/server.ts:get_icons",
+      "endpoint:src/server.ts:get_recent_icons",
+      "endpoint:src/server.ts:scan_project_icons",
+      "endpoint:src/server.ts:sync_icon"
+    ]
+  },
+  {
+    "id": "layer:icon-processing",
+    "name": "Icon Processing and Persistence",
+    "description": "Alias resolution, SVG rendering, preference memory, shared contracts and project icon component generation.",
+    "nodeIds": [
+      "file:src/icon-utils.ts",
+      "file:src/icon-utils.test.ts",
+      "file:src/memory.ts",
+      "file:src/project-sync.ts",
+      "file:src/types.ts",
+      "file:src/constants.ts"
+    ]
+  },
+  {
+    "id": "layer:build-and-release",
+    "name": "Build and Release",
+    "description": "Package manifest, TypeScript compiler settings, and the tag-triggered GitHub Actions workflow that publishes to npm.",
+    "nodeIds": [
+      "config:package.json",
+      "config:tsconfig.json",
+      "pipeline:.github/workflows/release.yml"
+    ]
+  },
+  {
+    "id": "layer:documentation",
+    "name": "Documentation",
+    "description": "Human usage guide and the agent-facing skill document describing the MCP tools.",
+    "nodeIds": [
+      "document:README.md",
+      "document:skills/SKILL.md"
+    ]
+  }
+]

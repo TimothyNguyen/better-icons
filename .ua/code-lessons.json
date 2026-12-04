@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T17:23:18.614Z",
+  "files": {
+    "src/index.ts": {
+      "overview": "Commander program that registers the setup, config, search, get and hidden serve commands and falls back to starting the MCP server.",
+      "sections": []
+    },
+    "src/server.ts": {
+      "overview": "Registers eleven Model Context Protocol tools over stdio and dispatches them to the Iconify API, preferences store and project sync helpers.",
+      "sections": []
+    },
+    "src/icon-utils.ts": {
+      "overview": "Resolves icon aliases, builds sized SVG markup and sorts search results by style or learned collection preferences.",
+      "sections": []
+    },
+    "src/memory.ts": {
+      "overview": "Persists per-collection usage counts and recent icon history under ~/.better-icons/preferences.json with atomic writes.",
+      "sections": []
+    },
+    "src/project-sync.ts": {
+      "overview": "Generates framework-specific icon components and appends them to an existing icons file while reporting existing entries.",
+      "sections": []
+    },
+    "src/agents.ts": {
+      "overview": "Describes the MCP config file location and detection state for each supported coding agent and builds its server entry.",
+      "sections": []
+    },
+    "src/utils.ts": {
+      "overview": "Reads and writes JSON config files safely and shortens absolute paths for terminal display.",
+      "sections": []
+    },
+    "src/types.ts": {
+      "overview": "Declares the MCP config, agent config, install result and Iconify API response interfaces used across the CLI.",
+      "sections": []
+    },
+    "src/constants.ts": {
+      "overview": "Exports the package name and version from package.json plus the Iconify API base URL.",
+      "sections": []
+    },
+    "src/commands/index.ts": {
+      "overview": "Re-exports the four command handlers consumed by the CLI entry point.",
+      "sections": []
+    },
+    "src/commands/setup.ts": {
+      "overview": "Interactive wizard that picks a config scope and agents, then merges the better-icons MCP server entry into each config file.",
+      "sections": []
+    },
+    "src/commands/config.ts": {
+      "overview": "Prints ready-to-paste MCP server JSON for standard agents and OpenCode plus known config file locations.",
+      "sections": []
+    },
+    "src/commands/search.ts": {
+      "overview": "Queries the Iconify search API, prints linked results or downloads matching icons as SVG files.",
+      "sections": []
+    },
+    "src/commands/get.ts": {
+      "overview": "Fetches one icon, renders its SVG and prints raw markup or a JSON object with dimensions.",
+      "sections": []
+    },
+    "src/agents.test.ts": {
+      "overview": "Bun tests asserting the agent config list, path conventions and generated MCP server config shapes.",
+      "sections": []
+    },
+    "src/icon-utils.test.ts": {
+      "overview": "Bun tests covering alias resolution depth, viewBox and fill handling in buildSvg, and style preference sorting.",
+      "sections": []
+    },
+    ".github/workflows/release.yml": {
+      "overview": "Tag-triggered GitHub Actions pipeline that writes release notes, builds with Bun and publishes to npm with a computed dist-tag.",
+      "sections": []
+    },
+    "package.json": {
+      "overview": "Declares the better-icons binary, Bun build and test scripts, and the MCP SDK, Commander, Chalk and Clack dependencies.",
+      "sections": []
+    },
+    "tsconfig.json": {
+      "overview": "Compiler options for the Bun/Node ESM TypeScript sources.",
+      "sections": []
+    },
+    "README.md": {
+      "overview": "Usage guide covering installation, MCP client configuration, CLI search and get examples, and tool descriptions.",
+      "sections": []
+    },
+    "skills/SKILL.md": {
+      "overview": "Skill instructions that teach an agent when and how to call the icon search, get and sync tools.",
+      "sections": []
+    }
+  }
+}

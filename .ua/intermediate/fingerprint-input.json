@@ -1,0 +1,27 @@
+{
+  "projectRoot": "/Users/timothy/Desktop/opspace/external/better-icons",
+  "filePaths": [
+    ".github/workflows/release.yml",
+    "README.md",
+    "package.json",
+    "skills/SKILL.md",
+    "src/agents.test.ts",
+    "src/agents.ts",
+    "src/commands/config.ts",
+    "src/commands/get.ts",
+    "src/commands/index.ts",
+    "src/commands/search.ts",
+    "src/commands/setup.ts",
+    "src/constants.ts",
+    "src/icon-utils.test.ts",
+    "src/icon-utils.ts",
+    "src/index.ts",
+    "src/memory.ts",
+    "src/project-sync.ts",
+    "src/server.ts",
+    "src/types.ts",
+    "src/utils.ts",
+    "tsconfig.json"
+  ],
+  "gitCommitHash": "033316ecb8f4982235af4111a2257e80231f5ab1"
+}

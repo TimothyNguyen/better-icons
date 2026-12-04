@@ -1,0 +1,2427 @@
+{
+  "batchIndex": 1,
+  "nodes": [
+    {
+      "id": "file:src/index.ts",
+      "type": "file",
+      "name": "CLI entry point",
+      "filePath": "src/index.ts",
+      "summary": "Commander program that registers the setup, config, search, get and hidden serve commands and falls back to starting the MCP server.",
+      "tags": [
+        "cli",
+        "entry-point",
+        "commander"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/server.ts",
+      "type": "file",
+      "name": "MCP server",
+      "filePath": "src/server.ts",
+      "summary": "Registers eleven Model Context Protocol tools over stdio and dispatches them to the Iconify API, preferences store and project sync helpers.",
+      "tags": [
+        "mcp",
+        "server",
+        "tools"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/icon-utils.ts",
+      "type": "file",
+      "name": "Icon utilities",
+      "filePath": "src/icon-utils.ts",
+      "summary": "Resolves icon aliases, builds sized SVG markup and sorts search results by style or learned collection preferences.",
+      "tags": [
+        "svg",
+        "iconify",
+        "utilities"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/memory.ts",
+      "type": "file",
+      "name": "Preferences store",
+      "filePath": "src/memory.ts",
+      "summary": "Persists per-collection usage counts and recent icon history under ~/.better-icons/preferences.json with atomic writes.",
+      "tags": [
+        "persistence",
+        "preferences",
+        "history"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/project-sync.ts",
+      "type": "file",
+      "name": "Project icon sync",
+      "filePath": "src/project-sync.ts",
+      "summary": "Generates framework-specific icon components and appends them to an existing icons file while reporting existing entries.",
+      "tags": [
+        "codegen",
+        "filesystem",
+        "framework"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/agents.ts",
+      "type": "file",
+      "name": "Agent registry",
+      "filePath": "src/agents.ts",
+      "summary": "Describes the MCP config file location and detection state for each supported coding agent and builds its server entry.",
+      "tags": [
+        "configuration",
+        "agents",
+        "installer"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/utils.ts",
+      "type": "file",
+      "name": "JSON and path helpers",
+      "filePath": "src/utils.ts",
+      "summary": "Reads and writes JSON config files safely and shortens absolute paths for terminal display.",
+      "tags": [
+        "filesystem",
+        "json",
+        "utilities"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/types.ts",
+      "type": "file",
+      "name": "Shared types",
+      "filePath": "src/types.ts",
+      "summary": "Declares the MCP config, agent config, install result and Iconify API response interfaces used across the CLI.",
+      "tags": [
+        "types",
+        "contracts"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/constants.ts",
+      "type": "file",
+      "name": "Constants",
+      "filePath": "src/constants.ts",
+      "summary": "Exports the package name and version from package.json plus the Iconify API base URL.",
+      "tags": [
+        "constants",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/commands/index.ts",
+      "type": "file",
+      "name": "Command barrel",
+      "filePath": "src/commands/index.ts",
+      "summary": "Re-exports the four command handlers consumed by the CLI entry point.",
+      "tags": [
+        "barrel",
+        "cli"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/commands/setup.ts",
+      "type": "file",
+      "name": "Setup command",
+      "filePath": "src/commands/setup.ts",
+      "summary": "Interactive wizard that picks a config scope and agents, then merges the better-icons MCP server entry into each config file.",
+      "tags": [
+        "cli",
+        "wizard",
+        "installer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:src/commands/config.ts",
+      "type": "file",
+      "name": "Config command",
+      "filePath": "src/commands/config.ts",
+      "summary": "Prints ready-to-paste MCP server JSON for standard agents and OpenCode plus known config file locations.",
+      "tags": [
+        "cli",
+        "configuration",
+        "help"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/commands/search.ts",
+      "type": "file",
+      "name": "Search command",
+      "filePath": "src/commands/search.ts",
+      "summary": "Queries the Iconify search API, prints linked results or downloads matching icons as SVG files.",
+      "tags": [
+        "cli",
+        "search",
+        "download"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/commands/get.ts",
+      "type": "file",
+      "name": "Get command",
+      "filePath": "src/commands/get.ts",
+      "summary": "Fetches one icon, renders its SVG and prints raw markup or a JSON object with dimensions.",
+      "tags": [
+        "cli",
+        "svg",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/agents.test.ts",
+      "type": "file",
+      "name": "Agent registry tests",
+      "filePath": "src/agents.test.ts",
+      "summary": "Bun tests asserting the agent config list, path conventions and generated MCP server config shapes.",
+      "tags": [
+        "test",
+        "agents",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/icon-utils.test.ts",
+      "type": "file",
+      "name": "Icon utility tests",
+      "filePath": "src/icon-utils.test.ts",
+      "summary": "Bun tests covering alias resolution depth, viewBox and fill handling in buildSvg, and style preference sorting.",
+      "tags": [
+        "test",
+        "svg",
+        "sorting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "pipeline:.github/workflows/release.yml",
+      "type": "pipeline",
+      "name": "Release workflow",
+      "filePath": ".github/workflows/release.yml",
+      "summary": "Tag-triggered GitHub Actions pipeline that writes release notes, builds with Bun and publishes to npm with a computed dist-tag.",
+      "tags": [
+        "ci",
+        "release",
+        "npm",
+        "github-actions"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:package.json",
+      "type": "config",
+      "name": "Package manifest",
+      "filePath": "package.json",
+      "summary": "Declares the better-icons binary, Bun build and test scripts, and the MCP SDK, Commander, Chalk and Clack dependencies.",
+      "tags": [
+        "manifest",
+        "dependencies",
+        "build"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:tsconfig.json",
+      "type": "config",
+      "name": "TypeScript config",
+      "filePath": "tsconfig.json",
+      "summary": "Compiler options for the Bun/Node ESM TypeScript sources.",
+      "tags": [
+        "typescript",
+        "compiler"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README",
+      "filePath": "README.md",
+      "summary": "Usage guide covering installation, MCP client configuration, CLI search and get examples, and tool descriptions.",
+      "tags": [
+        "documentation",
+        "usage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:skills/SKILL.md",
+      "type": "document",
+      "name": "Agent skill guide",
+      "filePath": "skills/SKILL.md",
+      "summary": "Skill instructions that teach an agent when and how to call the icon search, get and sync tools.",
+      "tags": [
+        "documentation",
+        "agent-skill"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/agents.ts:getClaudeCodeConfigPath",
+      "type": "function",
+      "name": "getClaudeCodeConfigPath",
+      "filePath": "src/agents.ts",
+      "lineRange": [
+        11,
+        21
+      ],
+      "summary": "Prefers ~/.claude.json for native installs and falls back to ~/.claude/settings.json.",
+      "tags": [
+        "paths",
+        "claude"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/agents.ts:isClaudeCodeDetected",
+      "type": "function",
+      "name": "isClaudeCodeDetected",
+      "filePath": "src/agents.ts",
+      "lineRange": [
+        26,
+        28
+      ],
+      "summary": "Reports whether either Claude Code config location exists.",
+      "tags": [
+        "detection",
+        "claude"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/agents.ts:getAgentConfigs",
+      "type": "function",
+      "name": "getAgentConfigs",
+      "filePath": "src/agents.ts",
+      "lineRange": [
+        30,
+        78
+      ],
+      "summary": "Builds the Cursor, Claude Code, OpenCode, Windsurf, VS Code and Antigravity config descriptors with detection flags.",
+      "tags": [
+        "agents",
+        "paths"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/agents.ts:getMcpServerConfig",
+      "type": "function",
+      "name": "getMcpServerConfig",
+      "filePath": "src/agents.ts",
+      "lineRange": [
+        80,
+        87
+      ],
+      "summary": "Returns the npx-based mcpServers entry used by most agents.",
+      "tags": [
+        "configuration",
+        "mcp"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/agents.ts:getOpenCodeMcpConfig",
+      "type": "function",
+      "name": "getOpenCodeMcpConfig",
+      "filePath": "src/agents.ts",
+      "lineRange": [
+        89,
+        97
+      ],
+      "summary": "Returns the local-command mcp entry OpenCode expects.",
+      "tags": [
+        "configuration",
+        "opencode"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/types.ts:McpConfig",
+      "type": "class",
+      "name": "McpConfig",
+      "filePath": "src/types.ts",
+      "lineRange": [
+        1,
+        15
+      ],
+      "summary": "Shape of agent config files with mcpServers and mcp server maps.",
+      "tags": [
+        "types",
+        "mcp"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/types.ts:AgentConfig",
+      "type": "class",
+      "name": "AgentConfig",
+      "filePath": "src/types.ts",
+      "lineRange": [
+        17,
+        23
+      ],
+      "summary": "Descriptor with display name, global and project config paths plus detection flag.",
+      "tags": [
+        "types",
+        "agents"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/types.ts:InstallResult",
+      "type": "class",
+      "name": "InstallResult",
+      "filePath": "src/types.ts",
+      "lineRange": [
+        27,
+        32
+      ],
+      "summary": "Per-agent outcome with success flag, path and optional error text.",
+      "tags": [
+        "types",
+        "installer"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/types.ts:IconifySearchResult",
+      "type": "class",
+      "name": "IconifySearchResult",
+      "filePath": "src/types.ts",
+      "lineRange": [
+        34,
+        40
+      ],
+      "summary": "Iconify search response with icon IDs, totals and collection counts.",
+      "tags": [
+        "types",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/types.ts:IconifyCollection",
+      "type": "class",
+      "name": "IconifyCollection",
+      "filePath": "src/types.ts",
+      "lineRange": [
+        42,
+        51
+      ],
+      "summary": "Collection metadata including name, icon total, author, license and category.",
+      "tags": [
+        "types",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/utils.ts:shortenPath",
+      "type": "function",
+      "name": "shortenPath",
+      "filePath": "src/utils.ts",
+      "lineRange": [
+        6,
+        16
+      ],
+      "summary": "Rewrites absolute paths relative to the working directory or home directory.",
+      "tags": [
+        "paths",
+        "formatting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/utils.ts:readJsonFile",
+      "type": "function",
+      "name": "readJsonFile",
+      "filePath": "src/utils.ts",
+      "lineRange": [
+        18,
+        27
+      ],
+      "summary": "Parses a JSON config file and returns an empty object when it is missing or invalid.",
+      "tags": [
+        "json",
+        "filesystem"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/utils.ts:writeJsonFile",
+      "type": "function",
+      "name": "writeJsonFile",
+      "filePath": "src/utils.ts",
+      "lineRange": [
+        29,
+        35
+      ],
+      "summary": "Creates parent directories and writes formatted JSON with a trailing newline.",
+      "tags": [
+        "json",
+        "filesystem"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/memory.ts:CollectionUsage",
+      "type": "class",
+      "name": "CollectionUsage",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        5,
+        8
+      ],
+      "summary": "Usage counter and last-used timestamp for one collection prefix.",
+      "tags": [
+        "types",
+        "preferences"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/memory.ts:IconHistoryEntry",
+      "type": "class",
+      "name": "IconHistoryEntry",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        10,
+        13
+      ],
+      "summary": "One recently retrieved icon with its ISO timestamp.",
+      "tags": [
+        "types",
+        "history"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/memory.ts:Preferences",
+      "type": "class",
+      "name": "Preferences",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        17,
+        20
+      ],
+      "summary": "Root preferences document holding collection usage and recent history.",
+      "tags": [
+        "types",
+        "preferences"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/memory.ts:IconFramework",
+      "type": "class",
+      "name": "IconFramework",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        15,
+        15
+      ],
+      "summary": "Union of supported component targets: react, vue, svelte, solid and svg.",
+      "tags": [
+        "types",
+        "framework"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/memory.ts:getPreferencesPath",
+      "type": "function",
+      "name": "getPreferencesPath",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        29,
+        31
+      ],
+      "summary": "Resolves ~/.better-icons/preferences.json.",
+      "tags": [
+        "paths",
+        "preferences"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/memory.ts:loadPreferences",
+      "type": "function",
+      "name": "loadPreferences",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        33,
+        50
+      ],
+      "summary": "Reads and validates the preferences file, falling back to empty defaults.",
+      "tags": [
+        "persistence",
+        "json"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/memory.ts:savePreferences",
+      "type": "function",
+      "name": "savePreferences",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        56,
+        80
+      ],
+      "summary": "Writes preferences through a temp file and atomic rename, cleaning up on failure.",
+      "tags": [
+        "persistence",
+        "atomic-write"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/memory.ts:trackUsage",
+      "type": "function",
+      "name": "trackUsage",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        86,
+        120
+      ],
+      "summary": "Increments a collection counter, updates recent history and retries the atomic save up to three times.",
+      "tags": [
+        "persistence",
+        "usage"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/memory.ts:getPreferredCollections",
+      "type": "function",
+      "name": "getPreferredCollections",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        122,
+        128
+      ],
+      "summary": "Returns collection prefixes ordered by descending usage count.",
+      "tags": [
+        "preferences",
+        "sorting"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/memory.ts:getRecentIcons",
+      "type": "function",
+      "name": "getRecentIcons",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        130,
+        133
+      ],
+      "summary": "Returns up to the requested number of recent history entries.",
+      "tags": [
+        "history"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/memory.ts:clearPreferences",
+      "type": "function",
+      "name": "clearPreferences",
+      "filePath": "src/memory.ts",
+      "lineRange": [
+        135,
+        137
+      ],
+      "summary": "Resets usage counts and history by saving empty defaults.",
+      "tags": [
+        "preferences",
+        "reset"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/icon-utils.ts:IconData",
+      "type": "class",
+      "name": "IconData",
+      "filePath": "src/icon-utils.ts",
+      "lineRange": [
+        1,
+        7
+      ],
+      "summary": "Raw icon body plus optional width, height and offsets.",
+      "tags": [
+        "types",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/icon-utils.ts:IconSet",
+      "type": "class",
+      "name": "IconSet",
+      "filePath": "src/icon-utils.ts",
+      "lineRange": [
+        9,
+        14
+      ],
+      "summary": "Iconify collection payload with icon bodies, aliases and default dimensions.",
+      "tags": [
+        "types",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/icon-utils.ts:resolveIconAlias",
+      "type": "function",
+      "name": "resolveIconAlias",
+      "filePath": "src/icon-utils.ts",
+      "lineRange": [
+        20,
+        31
+      ],
+      "summary": "Walks alias parents up to ten levels so an alias name resolves to a concrete icon.",
+      "tags": [
+        "aliases",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/icon-utils.ts:applyFillToBody",
+      "type": "function",
+      "name": "applyFillToBody",
+      "filePath": "src/icon-utils.ts",
+      "lineRange": [
+        40,
+        51
+      ],
+      "summary": "Injects a fill attribute into shape elements that have neither fill nor stroke.",
+      "tags": [
+        "svg",
+        "color"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/icon-utils.ts:buildSvg",
+      "type": "function",
+      "name": "buildSvg",
+      "filePath": "src/icon-utils.ts",
+      "lineRange": [
+        53,
+        69
+      ],
+      "summary": "Composes an SVG element with viewBox, size and fill from icon data and options.",
+      "tags": [
+        "svg",
+        "rendering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/icon-utils.ts:getIconPrefix",
+      "type": "function",
+      "name": "getIconPrefix",
+      "filePath": "src/icon-utils.ts",
+      "lineRange": [
+        74,
+        76
+      ],
+      "summary": "Returns the collection prefix before the colon in an icon ID.",
+      "tags": [
+        "parsing"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/icon-utils.ts:sortByPreferredCollections",
+      "type": "function",
+      "name": "sortByPreferredCollections",
+      "filePath": "src/icon-utils.ts",
+      "lineRange": [
+        78,
+        106
+      ],
+      "summary": "Orders icons so learned and style-appropriate collections come first without mutating input.",
+      "tags": [
+        "sorting",
+        "preferences"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/icon-utils.ts:sortByLearnedPreferences",
+      "type": "function",
+      "name": "sortByLearnedPreferences",
+      "filePath": "src/icon-utils.ts",
+      "lineRange": [
+        108,
+        128
+      ],
+      "summary": "Orders icons by the learned collection ranking and returns input unchanged when empty.",
+      "tags": [
+        "sorting",
+        "preferences"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/project-sync.ts:IconComponent",
+      "type": "class",
+      "name": "IconComponent",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        5,
+        9
+      ],
+      "summary": "Generated component description with name, source icon ID and SVG.",
+      "tags": [
+        "types",
+        "codegen"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/project-sync.ts:iconIdToComponentName",
+      "type": "function",
+      "name": "iconIdToComponentName",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        15,
+        26
+      ],
+      "summary": "Converts an icon name such as arrow-right into PascalCase with an Icon suffix.",
+      "tags": [
+        "naming",
+        "codegen"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/project-sync.ts:generateIconComponent",
+      "type": "function",
+      "name": "generateIconComponent",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        31,
+        53
+      ],
+      "summary": "Strips the XML declaration and dispatches to the selected framework generator.",
+      "tags": [
+        "codegen",
+        "framework"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/project-sync.ts:generateReactComponent",
+      "type": "function",
+      "name": "generateReactComponent",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        55,
+        69
+      ],
+      "summary": "Emits a React component with SVG attributes rewritten to camelCase and props spread.",
+      "tags": [
+        "codegen",
+        "react"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/project-sync.ts:generateVueComponent",
+      "type": "function",
+      "name": "generateVueComponent",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        71,
+        80
+      ],
+      "summary": "Emits a Vue options object whose template is the escaped SVG with attribute inheritance.",
+      "tags": [
+        "codegen",
+        "vue"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/project-sync.ts:generateSvelteComponent",
+      "type": "function",
+      "name": "generateSvelteComponent",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        87,
+        95
+      ],
+      "summary": "Emits raw SVG string exports plus a class-injecting helper for Svelte.",
+      "tags": [
+        "codegen",
+        "svelte"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/project-sync.ts:generateSolidComponent",
+      "type": "function",
+      "name": "generateSolidComponent",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        97,
+        102
+      ],
+      "summary": "Emits a Solid component that spreads SVG intrinsic element props.",
+      "tags": [
+        "codegen",
+        "solid"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/project-sync.ts:generateSvgExport",
+      "type": "function",
+      "name": "generateSvgExport",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        104,
+        107
+      ],
+      "summary": "Emits a plain exported SVG string constant as the fallback format.",
+      "tags": [
+        "codegen",
+        "svg"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/project-sync.ts:parseExistingIcons",
+      "type": "function",
+      "name": "parseExistingIcons",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        112,
+        154
+      ],
+      "summary": "Regex-scans an icons file for icon-ID comments paired with export names, including Vue comments.",
+      "tags": [
+        "parsing",
+        "filesystem"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/project-sync.ts:getFileHeader",
+      "type": "function",
+      "name": "getFileHeader",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        159,
+        193
+      ],
+      "summary": "Returns the framework-specific generated-file banner and type imports.",
+      "tags": [
+        "codegen",
+        "header"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/project-sync.ts:addIconToFile",
+      "type": "function",
+      "name": "addIconToFile",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        199,
+        239
+      ],
+      "summary": "Detects duplicates, creates directories, appends generated component code and returns the component name.",
+      "tags": [
+        "filesystem",
+        "codegen"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/project-sync.ts:getImportStatement",
+      "type": "function",
+      "name": "getImportStatement",
+      "filePath": "src/project-sync.ts",
+      "lineRange": [
+        244,
+        261
+      ],
+      "summary": "Builds the named import statement for a component from the target file name.",
+      "tags": [
+        "imports",
+        "codegen"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/server.ts:parseSearchResult",
+      "type": "function",
+      "name": "parseSearchResult",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        28,
+        40
+      ],
+      "summary": "Type guard that accepts Iconify search payloads with an icons array and numeric total.",
+      "tags": [
+        "validation",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/server.ts:parseIconSet",
+      "type": "function",
+      "name": "parseIconSet",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        42,
+        51
+      ],
+      "summary": "Type guard that accepts payloads carrying icons or aliases.",
+      "tags": [
+        "validation",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/server.ts:parseCollections",
+      "type": "function",
+      "name": "parseCollections",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        54,
+        59
+      ],
+      "summary": "Type guard that accepts a non-array object as a collection map.",
+      "tags": [
+        "validation",
+        "iconify"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/server.ts:getTimeAgo",
+      "type": "function",
+      "name": "getTimeAgo",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        61,
+        71
+      ],
+      "summary": "Formats a timestamp as just now, minutes, hours, days or a locale date.",
+      "tags": [
+        "formatting",
+        "history"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/server.ts:runServer",
+      "type": "function",
+      "name": "runServer",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        73,
+        627
+      ],
+      "summary": "Creates the MCP server, registers all icon tools and connects the stdio transport.",
+      "tags": [
+        "mcp",
+        "server",
+        "tools"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/commands/setup.ts:setupCommand",
+      "type": "function",
+      "name": "setupCommand",
+      "filePath": "src/commands/setup.ts",
+      "lineRange": [
+        32,
+        220
+      ],
+      "summary": "Runs the interactive scope and agent selection, merges MCP entries and reports per-agent results.",
+      "tags": [
+        "cli",
+        "installer"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/commands/config.ts:configCommand",
+      "type": "function",
+      "name": "configCommand",
+      "filePath": "src/commands/config.ts",
+      "lineRange": [
+        5,
+        30
+      ],
+      "summary": "Prints copy-paste MCP JSON blocks and config paths using Clack notes.",
+      "tags": [
+        "cli",
+        "configuration"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/commands/search.ts:searchCommand",
+      "type": "function",
+      "name": "searchCommand",
+      "filePath": "src/commands/search.ts",
+      "lineRange": [
+        17,
+        70
+      ],
+      "summary": "Searches Iconify and prints JSON, terminal links or triggers a download.",
+      "tags": [
+        "cli",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/commands/search.ts:downloadIcons",
+      "type": "function",
+      "name": "downloadIcons",
+      "filePath": "src/commands/search.ts",
+      "lineRange": [
+        72,
+        152
+      ],
+      "summary": "Groups icon IDs by prefix, fetches each collection and writes SVG files to the output directory.",
+      "tags": [
+        "download",
+        "filesystem"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/commands/get.ts:getCommand",
+      "type": "function",
+      "name": "getCommand",
+      "filePath": "src/commands/get.ts",
+      "lineRange": [
+        11,
+        50
+      ],
+      "summary": "Fetches and renders one icon, printing raw SVG or JSON metadata.",
+      "tags": [
+        "cli",
+        "svg"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:src/server.ts:search_icons",
+      "type": "endpoint",
+      "name": "search_icons",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        80,
+        127
+      ],
+      "summary": "MCP tool that queries Iconify search and returns icon IDs ordered by learned preferences.",
+      "tags": [
+        "mcp-tool",
+        "search"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "endpoint:src/server.ts:get_icon",
+      "type": "endpoint",
+      "name": "get_icon",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        130,
+        178
+      ],
+      "summary": "MCP tool that returns one icon as SVG, JSX and Iconify component snippets.",
+      "tags": [
+        "mcp-tool",
+        "svg"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "endpoint:src/server.ts:list_collections",
+      "type": "endpoint",
+      "name": "list_collections",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        181,
+        219
+      ],
+      "summary": "MCP tool that lists collections filtered by category or name, sorted by icon count.",
+      "tags": [
+        "mcp-tool",
+        "collections"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:src/server.ts:recommend_icons",
+      "type": "endpoint",
+      "name": "recommend_icons",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        222,
+        257
+      ],
+      "summary": "MCP tool that searches a use case and orders results by style and learned collections.",
+      "tags": [
+        "mcp-tool",
+        "recommendation"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "endpoint:src/server.ts:get_icon_preferences",
+      "type": "endpoint",
+      "name": "get_icon_preferences",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        260,
+        291
+      ],
+      "summary": "MCP tool that reports learned collection usage counts and last-used dates.",
+      "tags": [
+        "mcp-tool",
+        "preferences"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:src/server.ts:clear_icon_preferences",
+      "type": "endpoint",
+      "name": "clear_icon_preferences",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        294,
+        309
+      ],
+      "summary": "MCP tool that resets learned preferences and history.",
+      "tags": [
+        "mcp-tool",
+        "preferences"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:src/server.ts:find_similar_icons",
+      "type": "endpoint",
+      "name": "find_similar_icons",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        312,
+        386
+      ],
+      "summary": "MCP tool that finds the same icon name in other collections plus related names.",
+      "tags": [
+        "mcp-tool",
+        "discovery"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "endpoint:src/server.ts:get_icons",
+      "type": "endpoint",
+      "name": "get_icons",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        389,
+        475
+      ],
+      "summary": "MCP tool that batch-fetches up to twenty icons grouped by prefix and keeps input order.",
+      "tags": [
+        "mcp-tool",
+        "batch"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "endpoint:src/server.ts:get_recent_icons",
+      "type": "endpoint",
+      "name": "get_recent_icons",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        478,
+        511
+      ],
+      "summary": "MCP tool that lists recently retrieved icons with relative timestamps.",
+      "tags": [
+        "mcp-tool",
+        "history"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:src/server.ts:scan_project_icons",
+      "type": "endpoint",
+      "name": "scan_project_icons",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        518,
+        549
+      ],
+      "summary": "MCP tool that parses an icons file and reports the components it already defines.",
+      "tags": [
+        "mcp-tool",
+        "project-sync"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "endpoint:src/server.ts:sync_icon",
+      "type": "endpoint",
+      "name": "sync_icon",
+      "filePath": "src/server.ts",
+      "lineRange": [
+        552,
+        622
+      ],
+      "summary": "MCP tool that fetches an icon, adds it to the project icons file and returns import and usage snippets.",
+      "tags": [
+        "mcp-tool",
+        "project-sync"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "concept:mcp-server",
+      "type": "concept",
+      "name": "mcp-server",
+      "summary": "Model Context Protocol server exposing icon tools to coding agents over stdio.",
+      "tags": [
+        "architecture",
+        "mcp"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "concept:iconify-api",
+      "type": "concept",
+      "name": "iconify-api",
+      "summary": "Remote Iconify API that serves search results, collection metadata and icon bodies.",
+      "tags": [
+        "external-service",
+        "iconify"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "concept:svg-generation",
+      "type": "concept",
+      "name": "svg-generation",
+      "summary": "Pipeline that resolves an icon body into sized, colorable SVG markup.",
+      "tags": [
+        "rendering",
+        "svg"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "concept:learned-preferences",
+      "type": "concept",
+      "name": "learned-preferences",
+      "summary": "Usage-driven ranking that prioritizes frequently used icon collections.",
+      "tags": [
+        "personalization",
+        "ranking"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "concept:project-icon-sync",
+      "type": "concept",
+      "name": "project-icon-sync",
+      "summary": "Workflow that writes generated icon components into the user's own source tree.",
+      "tags": [
+        "codegen",
+        "workflow"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/agents.ts",
+      "target": "function:src/agents.ts:getClaudeCodeConfigPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/agents.ts",
+      "target": "function:src/agents.ts:isClaudeCodeDetected",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/agents.ts",
+      "target": "function:src/agents.ts:getAgentConfigs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/agents.ts",
+      "target": "function:src/agents.ts:getMcpServerConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/agents.ts",
+      "target": "function:src/agents.ts:getOpenCodeMcpConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/types.ts",
+      "target": "class:src/types.ts:McpConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/types.ts",
+      "target": "class:src/types.ts:AgentConfig",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/types.ts",
+      "target": "class:src/types.ts:InstallResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/types.ts",
+      "target": "class:src/types.ts:IconifySearchResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/types.ts",
+      "target": "class:src/types.ts:IconifyCollection",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/utils.ts",
+      "target": "function:src/utils.ts:shortenPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/utils.ts",
+      "target": "function:src/utils.ts:readJsonFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/utils.ts",
+      "target": "function:src/utils.ts:writeJsonFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "class:src/memory.ts:CollectionUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "class:src/memory.ts:IconHistoryEntry",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "class:src/memory.ts:Preferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "class:src/memory.ts:IconFramework",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "function:src/memory.ts:getPreferencesPath",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "function:src/memory.ts:loadPreferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "function:src/memory.ts:savePreferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "function:src/memory.ts:trackUsage",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "function:src/memory.ts:getPreferredCollections",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "function:src/memory.ts:getRecentIcons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "function:src/memory.ts:clearPreferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "class:src/icon-utils.ts:IconData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "class:src/icon-utils.ts:IconSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "function:src/icon-utils.ts:resolveIconAlias",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "function:src/icon-utils.ts:applyFillToBody",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "function:src/icon-utils.ts:buildSvg",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "function:src/icon-utils.ts:getIconPrefix",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "function:src/icon-utils.ts:sortByPreferredCollections",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "function:src/icon-utils.ts:sortByLearnedPreferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "class:src/project-sync.ts:IconComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:iconIdToComponentName",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:generateIconComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:generateReactComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:generateVueComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:generateSvelteComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:generateSolidComponent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:generateSvgExport",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:parseExistingIcons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:getFileHeader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:addIconToFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "function:src/project-sync.ts:getImportStatement",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "function:src/server.ts:parseSearchResult",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "function:src/server.ts:parseIconSet",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "function:src/server.ts:parseCollections",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "function:src/server.ts:getTimeAgo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "function:src/server.ts:runServer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/commands/setup.ts",
+      "target": "function:src/commands/setup.ts:setupCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/commands/config.ts",
+      "target": "function:src/commands/config.ts:configCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/commands/search.ts",
+      "target": "function:src/commands/search.ts:searchCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/commands/search.ts",
+      "target": "function:src/commands/search.ts:downloadIcons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/commands/get.ts",
+      "target": "function:src/commands/get.ts:getCommand",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:search_icons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:get_icon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:list_collections",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:recommend_icons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:get_icon_preferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:clear_icon_preferences",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:find_similar_icons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:get_icons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:get_recent_icons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:scan_project_icons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "endpoint:src/server.ts:sync_icon",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/index.ts",
+      "target": "file:src/commands/index.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/index.ts",
+      "target": "file:src/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/index.ts",
+      "target": "file:src/server.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "file:src/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "file:src/icon-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "file:src/memory.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "file:src/project-sync.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "file:src/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/setup.ts",
+      "target": "file:src/agents.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/setup.ts",
+      "target": "file:src/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/setup.ts",
+      "target": "file:src/utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/config.ts",
+      "target": "file:src/agents.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/search.ts",
+      "target": "file:src/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/search.ts",
+      "target": "file:src/icon-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/search.ts",
+      "target": "file:src/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/get.ts",
+      "target": "file:src/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/get.ts",
+      "target": "file:src/icon-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/agents.ts",
+      "target": "file:src/constants.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/agents.ts",
+      "target": "file:src/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/utils.ts",
+      "target": "file:src/types.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "file:src/memory.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/agents.test.ts",
+      "target": "file:src/agents.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/icon-utils.test.ts",
+      "target": "file:src/icon-utils.ts",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/constants.ts",
+      "target": "config:package.json",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:src/commands/index.ts",
+      "target": "function:src/commands/setup.ts:setupCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/commands/index.ts",
+      "target": "function:src/commands/config.ts:configCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/commands/index.ts",
+      "target": "function:src/commands/search.ts:searchCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/commands/index.ts",
+      "target": "function:src/commands/get.ts:getCommand",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/server.ts:runServer",
+      "target": "function:src/icon-utils.ts:resolveIconAlias",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8,
+      "description": "get_icon/sync_icon resolve aliases through runServer wiring"
+    },
+    {
+      "source": "function:src/server.ts:runServer",
+      "target": "function:src/icon-utils.ts:buildSvg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/server.ts:runServer",
+      "target": "function:src/memory.ts:trackUsage",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/server.ts:runServer",
+      "target": "function:src/project-sync.ts:addIconToFile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/server.ts:runServer",
+      "target": "function:src/project-sync.ts:parseExistingIcons",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/search.ts:searchCommand",
+      "target": "function:src/commands/search.ts:downloadIcons",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/get.ts:getCommand",
+      "target": "function:src/icon-utils.ts:buildSvg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/search.ts:downloadIcons",
+      "target": "function:src/icon-utils.ts:buildSvg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/setup.ts:setupCommand",
+      "target": "function:src/agents.ts:getAgentConfigs",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/setup.ts:setupCommand",
+      "target": "function:src/agents.ts:getMcpServerConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/setup.ts:setupCommand",
+      "target": "function:src/agents.ts:getOpenCodeMcpConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/setup.ts:setupCommand",
+      "target": "function:src/utils.ts:shortenPath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/setup.ts:setupCommand",
+      "target": "function:src/utils.ts:readJsonFile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/setup.ts:setupCommand",
+      "target": "function:src/utils.ts:writeJsonFile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/config.ts:configCommand",
+      "target": "function:src/agents.ts:getMcpServerConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/commands/config.ts:configCommand",
+      "target": "function:src/agents.ts:getOpenCodeMcpConfig",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/project-sync.ts:addIconToFile",
+      "target": "function:src/project-sync.ts:parseExistingIcons",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/project-sync.ts:addIconToFile",
+      "target": "function:src/project-sync.ts:iconIdToComponentName",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/project-sync.ts:addIconToFile",
+      "target": "function:src/project-sync.ts:generateIconComponent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/project-sync.ts:generateIconComponent",
+      "target": "function:src/project-sync.ts:generateReactComponent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/project-sync.ts:generateIconComponent",
+      "target": "function:src/project-sync.ts:generateVueComponent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/project-sync.ts:generateIconComponent",
+      "target": "function:src/project-sync.ts:generateSvelteComponent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/project-sync.ts:generateIconComponent",
+      "target": "function:src/project-sync.ts:generateSolidComponent",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/project-sync.ts:generateIconComponent",
+      "target": "function:src/project-sync.ts:generateSvgExport",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/memory.ts:trackUsage",
+      "target": "function:src/memory.ts:loadPreferences",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/memory.ts:trackUsage",
+      "target": "function:src/memory.ts:savePreferences",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/memory.ts:getPreferredCollections",
+      "target": "function:src/memory.ts:loadPreferences",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/memory.ts:getRecentIcons",
+      "target": "function:src/memory.ts:loadPreferences",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/memory.ts:clearPreferences",
+      "target": "function:src/memory.ts:savePreferences",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/memory.ts:loadPreferences",
+      "target": "function:src/memory.ts:getPreferencesPath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/memory.ts:savePreferences",
+      "target": "function:src/memory.ts:getPreferencesPath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/agents.ts:getAgentConfigs",
+      "target": "function:src/agents.ts:getClaudeCodeConfigPath",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/agents.ts:getAgentConfigs",
+      "target": "function:src/agents.ts:isClaudeCodeDetected",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/icon-utils.ts:sortByPreferredCollections",
+      "target": "function:src/icon-utils.ts:getIconPrefix",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/icon-utils.ts:sortByLearnedPreferences",
+      "target": "function:src/icon-utils.ts:getIconPrefix",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:src/icon-utils.ts:buildSvg",
+      "target": "function:src/icon-utils.ts:applyFillToBody",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "endpoint:src/server.ts:get_icon",
+      "target": "function:src/icon-utils.ts:resolveIconAlias",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "endpoint:src/server.ts:get_icon",
+      "target": "function:src/icon-utils.ts:buildSvg",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "endpoint:src/server.ts:sync_icon",
+      "target": "function:src/project-sync.ts:addIconToFile",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "endpoint:src/server.ts:scan_project_icons",
+      "target": "function:src/project-sync.ts:parseExistingIcons",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "endpoint:src/server.ts:recommend_icons",
+      "target": "function:src/icon-utils.ts:sortByPreferredCollections",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "endpoint:src/server.ts:find_similar_icons",
+      "target": "function:src/icon-utils.ts:sortByLearnedPreferences",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "endpoint:src/server.ts:search_icons",
+      "target": "function:src/memory.ts:getPreferredCollections",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/agents.ts",
+      "target": "file:src/agents.test.ts",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "file:src/icon-utils.test.ts",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:src/index.ts",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5,
+      "description": "Documents CLI usage"
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:src/server.ts",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5,
+      "description": "Documents the MCP tools"
+    },
+    {
+      "source": "document:README.md",
+      "target": "pipeline:.github/workflows/release.yml",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5,
+      "description": "Mentions the release process"
+    },
+    {
+      "source": "document:skills/SKILL.md",
+      "target": "file:src/server.ts",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5,
+      "description": "Instructs agents to use the MCP tools"
+    },
+    {
+      "source": "config:package.json",
+      "target": "file:src/index.ts",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6,
+      "description": "bin and main point at the built entry point"
+    },
+    {
+      "source": "config:tsconfig.json",
+      "target": "file:src/index.ts",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6,
+      "description": "Compiler options for the TypeScript sources"
+    },
+    {
+      "source": "pipeline:.github/workflows/release.yml",
+      "target": "config:package.json",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7,
+      "description": "Builds and publishes the package to npm"
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "concept:mcp-server",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/server.ts",
+      "target": "concept:iconify-api",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:src/icon-utils.ts",
+      "target": "concept:svg-generation",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/memory.ts",
+      "target": "concept:learned-preferences",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "file:src/project-sync.ts",
+      "target": "concept:project-icon-sync",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}
